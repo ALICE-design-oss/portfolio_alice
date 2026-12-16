@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alice OUEDRAOGO — Portfolio</title>
+  <meta name="description" content="Portfolio d'Alice OUEDRAOGO, Développeuse, Analyste de données et Science de données.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav container">
+      <a href="#" class="logo">Alice<span>.data</span></a>
+
+      <ul class="nav-links">
+        <li><a href="#about" data-i18n="nav.about">À propos</a></li>
+        <li><a href="#education" data-i18n="nav.education">Formation</a></li>
+        <li><a href="#experience" data-i18n="nav.experience">Expérience</a></li>
+        <li><a href="#skills" data-i18n="nav.skills">Compétences</a></li>
+        <li><a href="#certifications" data-i18n="nav.certifications">Certifications</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">Projets</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+
+      <div class="lang-switch" role="group" aria-label="Langue">
+        <button type="button" class="lang-btn active" data-lang="fr">FR</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Portfolio Professionnel</p>
+          <h1>OUEDRAOGO Alice</h1>
+          <p class="subtitle" data-i18n="hero.subtitle">Développeuse · Analyste de données · Science de données</p>
+          <p class="quote" data-i18n="hero.quote">« Donner du sens aux données, transformer l’intelligence en solutions et créer de l’impact numérique. »</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" data-i18n="hero.btnProjects">Voir mes projets</a>
+            <a href="cv/CV_Alice_OUEDRAOGO.pdf" class="btn btn-outline" download data-i18n="hero.btnCV">📄 Télécharger mon CV</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="images/alice.jpeg" alt="Photo d'Alice OUEDRAOGO">
+        </div>
+      </div>
+    </section>
+
+    <!-- À PROPOS -->
+    <section id="about" class="section">
+      <div class="container">
+        <p class="section-label" data-i18n="about.label">Qui suis-je</p>
+        <h2 data-i18n="about.title">À propos de moi</h2>
+        <p class="lead" data-i18n-html="about.lead">
+          Titulaire d’une <strong>Licence en Génie Logiciel, option Analyse de données (UVBF)</strong> de l’Université Virtuelle du Burkina Faso, je réunis une triple compétence en <strong>développement web</strong>, <strong>analyse de données</strong> et <strong>science des données</strong>. Passionnée par l’intelligence artificielle, le machine learning et le deep learning, je conçois des solutions numériques innovantes pour collecter, structurer, analyser et prédire à partir des données. Mon objectif : digitaliser les processus, innover et mettre la puissance de la data au service de la prise de décision.
+        </p>
+
+        <div class="stats">
+          <div class="stat"><span class="stat-num">1</span><span class="stat-label" data-i18n="stats.1">Licence en Informatique</span></div>
+          <div class="stat"><span class="stat-num">4</span><span class="stat-label" data-i18n="stats.2">Projets réalisés / en cours</span></div>
+          <div class="stat"><span class="stat-num">5+</span><span class="stat-label" data-i18n="stats.3">Technologies maîtrisées</span></div>
+          <div class="stat"><span class="stat-num">2</span><span class="stat-label" data-i18n="stats.4">Stages professionnels</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMATION -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <p class="section-label" data-i18n="edu.label">Parcours académique</p>
+        <h2 data-i18n="edu.title">Formation</h2>
+        <div class="timeline">
+
+          <article class="timeline-item">
+            <span class="timeline-date">2026</span>
+            <div class="timeline-content">
+              <h3 data-i18n="edu.1.title">Formation en collecte de données avec KoboToolbox</h3>
+              <p class="muted" data-i18n="edu.1.school">Formation e-learning — Niger</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-date">2026</span>
+            <div class="timeline-content">
+              <h3 data-i18n="edu.2.title">Formation en analyse de données avec R</h3>
+              <p class="muted" data-i18n="edu.2.school">Formation e-learning — Niger</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-date">2024 – 2025</span>
+            <div class="timeline-content">
+              <h3 data-i18n="edu.3.title">Licence en Génie Logiciel — Option Analyse de données</h3>
+              <p class="muted" data-i18n="edu.3.school">Université Virtuelle du Burkina Faso (UVBF)</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-date">2021 – 2022</span>
+            <div class="timeline-content">
+              <h3 data-i18n="edu.4.title">Baccalauréat série D</h3>
+              <p class="muted" data-i18n="edu.4.school">Burkina Faso</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPÉRIENCE -->
+    <section id="experience" class="section">
+      <div class="container">
+        <p class="section-label" data-i18n="exp.label">Parcours professionnel</p>
+        <h2 data-i18n="exp.title">Expérience Professionnelle</h2>
+        <div class="cards">
+          <article class="card">
+            <h3 data-i18n="exp.1.role">Stagiaire</h3>
+            <p class="muted" data-i18n="exp.1.company">ANSSEAT · Mai 2026 – Août 2026</p>
+            <ul>
+              <li data-i18n="exp.1.task1">Participation à des projets de traitement et d’analyse de données.</li>
+              <li data-i18n="exp.1.task2">Contribution au développement de solutions numériques internes.</li>
+              <li data-i18n="exp.1.task3">Rédaction de documentation technique et reporting.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="exp.2.role">Stagiaire en ligne</h3>
+            <p class="muted" data-i18n="exp.2.company">Neerelab Technology · Février 2026 – Juillet 2026</p>
+            <ul>
+              <li data-i18n="exp.2.task1">Développement web et intégration de fonctionnalités.</li>
+              <li data-i18n="exp.2.task2">Développement des API.</li>
+              <li data-i18n="exp.2.task3">Travail collaboratif à distance avec une équipe tech.</li>
+              <li data-i18n="exp.2.task4">Utilisation de Git et des bonnes pratiques de versioning.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPÉTENCES -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <p class="section-label" data-i18n="skills.label">Savoir-faire</p>
+        <h2 data-i18n="skills.title">Compétences</h2>
+        <div class="skills-grid">
+          <div class="skill-block">
+            <h3 data-i18n="skills.1.title">💻 Développement</h3>
+            <ul>
+              <li>Python</li>
+              <li>R</li>
+              <li>HTML / CSS</li>
+              <li>JavaScript</li>
+              <li>Node.js</li>
+            </ul>
+          </div>
+          <div class="skill-block">
+            <h3 data-i18n="skills.2.title">📊 Data & Intelligence Artificielle</h3>
+            <ul>
+              <li data-i18n="skills.2.item1">SQL, Pandas, Excel, Power BI</li>
+              <li data-i18n="skills.2.item2">Machine Learning & Deep Learning</li>
+              <li data-i18n="skills.2.item3">Intelligence Artificielle appliquée</li>
+              <li data-i18n="skills.2.item4">PostgreSQL, MongoDB</li>
+            </ul>
+          </div>
+          <div class="skill-block">
+            <h3 data-i18n="skills.3.title">🛠️ Outils</h3>
+            <ul>
+              <li>Git, GitHub</li>
+              <li>VS Code</li>
+            </ul>
+          </div>
+          <div class="skill-block">
+            <h3 data-i18n="skills.4.title">🌍 Langues</h3>
+            <ul>
+              <li data-i18n="skills.4.item1">Français — Courant</li>
+              <li data-i18n="skills.4.item2">Anglais — Écrit</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <p class="section-label" data-i18n="cert.label">Preuves & validations</p>
+        <h2 data-i18n="cert.title">Certifications & Formations</h2>
+        <div class="cert-grid">
+
+          <article class="cert-card">
+            <span class="cert-icon">🎓</span>
+            <h3 data-i18n="cert.1.title">Licence UVBF — Génie Logiciel</h3>
+            <p class="muted" data-i18n="cert.1.desc">Option Analyse de données — Université Virtuelle du Burkina Faso</p>
+            <span class="cert-year">2024 – 2025</span>
+          </article>
+
+          <article class="cert-card cert-card-cv">
+            <span class="cert-icon">📄</span>
+            <h3 data-i18n="cert.2.title">Formation en analyse de données avec R</h3>
+            <p class="muted" data-i18n="cert.2.desc">Certificat de formation en analyse de données avec R.</p>
+            <a href="Certificat%20de%20Formation%20e-learning%20niger.pdf"
+               class="btn btn-primary btn-sm"
+               download
+               data-i18n="cert.2.btn">📄 Télécharger mon certificat R</a>
+          </article>
+
+          <article class="cert-card cert-card-cv">
+            <span class="cert-icon">📄</span>
+            <h3 data-i18n="cert.3.title">Formation en collecte de données avec KoboToolbox</h3>
+            <p class="muted" data-i18n="cert.3.desc">Certificat de formation en collecte de données avec KoboToolbox.</p>
+            <a href="Certificat%20de%20Formation%20kobotoolbox%20e-learning%20niger.pdf"
+               class="btn btn-primary btn-sm"
+               download
+               data-i18n="cert.3.btn">📄 Télécharger mon certificat KoboToolbox</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <p class="section-label" data-i18n="proj.label">Travaux & Réalisations</p>
+        <h2 data-i18n="proj.title">Projets & Recherche</h2>
+        <div class="cards">
+          <article class="card project-card">
+            <p class="tag" data-i18n="proj.1.tag">Développement Web</p>
+            <h3 data-i18n="proj.1.title">ARIGATO — Système de gestion</h3>
+            <p data-i18n="proj.1.desc">Conception et développement d’un site web complet de gestion permettant de centraliser et d’automatiser les processus métier.</p>
+            <p class="tech">Node.js · JavaScript · PostgreSQL</p>
+          </article>
+
+          <article class="card project-card">
+            <p class="tag" data-i18n="proj.2.tag">Développement Web</p>
+            <h3 data-i18n="proj.2.title">Suivi des activités par année</h3>
+            <p data-i18n="proj.2.desc">Application web de suivi et d’organisation d’activités annuelles avec visualisation et structuration des données.</p>
+            <p class="tech">HTML/CSS · JavaScript</p>
+          </article>
+
+          <article class="card project-card">
+            <p class="tag" data-i18n="proj.3.tag">IA · NLP</p>
+            <h3 data-i18n="proj.3.title">Chatbot médical intelligent</h3>
+            <p data-i18n="proj.3.desc">Développement d’un assistant conversationnel permettant d’identifier une maladie probable à partir de la description des symptômes par l’utilisateur.</p>
+            <p class="tech">Python · NLP · IA</p>
+          </article>
+
+          <article class="card project-card">
+            <p class="tag" data-i18n="proj.4.tag">Deep Learning · Vision</p>
+            <h3 data-i18n="proj.4.title">Détection d’images manipulées ou générées par IA</h3>
+            <p data-i18n="proj.4.desc">Système intelligent de détection automatique d’images falsifiées ou synthétiques à l’aide de modèles de deep learning.</p>
+            <p class="tech">Python · Deep Learning · CNN</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-card">
+          <h2 data-i18n="contact.title">Me contacter</h2>
+          <p data-i18n="contact.desc">Disponible pour échanger sur des thématiques en lien avec mes centres d’intérêts.</p>
+          <div class="contact-pills">
+            <a href="mailto:ouedraogoalice056@gmail.com" class="pill">📧 ouedraogoalice056@gmail.com</a>
+            <a href="tel:+22661312010" class="pill">📱 +226 61 31 20 10</a>
+            <a href="https://github.com/ALICE-design-oss" target="_blank" rel="noopener" class="pill">💻 GitHub</a>
+            <a href="cv/CV_Alice_OUEDRAOGO.pdf" class="pill" download data-i18n="contact.cv">📄 Télécharger mon CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p data-i18n="footer.text">© 2026 Alice OUEDRAOGO — Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
